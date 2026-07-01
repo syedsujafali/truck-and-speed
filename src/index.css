@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* Premium dark mode palette with warm gold accents */
+  --color-ink: #060815;         /* rich midnight surface */
+  --color-ink-soft: #121a2f;    /* softer dark surface */
+  --color-primary: #b0894a;     /* warm gold accent */
+  --color-primary-dark: #8f6d35;/* deeper gold hover */
+  --color-primary-light: #f3ead0; /* soft cream tinted background */
+  --color-volt: #e4c96f;        /* luxe accent for highlights */
+  --color-slate: #9e9686;       /* muted secondary text */
+  --color-slate-light: #c6bfae; /* soft tertiary text */
+  --color-mist: #f3ede0;        /* light neutral background */
+  --color-line: #d7ccba;        /* warm border tone */
+
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #05070f;
+  color: #0a0e1a;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: #b0894a;
+  color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f5fa;
+}
+::-webkit-scrollbar-thumb {
+  background: #b0894a;
+  border-radius: 999px;
+}
+
+
+/* Marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+/* Loader */
+@keyframes loaderBar {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-16px); }
+}
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+.animate-pulse-dot {
+  animation: pulseDot 1.8s ease-in-out infinite;
+}
+
+/* Soft glow utilities */
+.glow-primary {
+  box-shadow: 0 30px 80px -20px rgba(53, 82, 255, 0.45);
+}
+.glow-volt {
+  box-shadow: 0 20px 60px -15px rgba(198, 255, 94, 0.35);
+}
+
+/* Grid pattern background — premium tech texture */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+.bg-grid-dark {
+  background-image:
+    linear-gradient(rgba(10, 14, 26, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 14, 26, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Editorial link underline */
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1.5px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Premium card lift */
+.card-lift {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s ease, border-color 0.4s ease;
+}
+.card-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px -20px rgba(10, 14, 26, 0.18);
+}
+
+/* Text mask reveal helper */
+.mask-reveal {
+  overflow: hidden;
+  display: block;
+}
+
+/* Gradient text */
+.text-gradient {
+  background: linear-gradient(90deg, #b0894a, #e4c96f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
