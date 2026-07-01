@@ -20,18 +20,13 @@ export default function Footer() {
       <div className="relative mx-auto max-w-[1440px] px-6 py-20 lg:px-12">
         <div className="grid grid-cols-1 gap-14 md:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <Link to="/" className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 font-display text-sm font-bold text-volt">
-                TS
-              </span>
-              <span className="font-display text-lg font-semibold text-white">
-                Truck<span className="text-primary">&amp;</span>Speed
-              </span>
+            <Link to="/" className="flex items-center gap-3">
+              <img src="/images/logo.png" alt="Truck and Speed logo" className="h-14 w-auto rounded-xl object-contain" />
             </Link>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-slate-light">
-              Truck and Speed is a premium industrial partner delivering manufacturer representation, strategic
-              consulting, and cinematic media production for equipment and heavy-industry brands that refuse to
-              look ordinary.
+              Truck and Speed is a professional truck and van upfitting center delivering fleet customization,
+              commercial vehicle accessories, installation services, and complementary consulting and media support
+              for work-ready vehicles.
             </p>
             <div className="mt-8 flex gap-3">
               {[

@@ -199,6 +199,73 @@ export const industrialMarketing: ServicePageData = {
   ctaImage: images.factoryVintage,
 };
 
+export const truckAndVanUpfitting: ServicePageData = {
+  slug: "truck-and-van-upfitting",
+  metaTitle: "Truck & Van Upfitting for Fleets, Contractors & Work Vehicles",
+  metaDescription:
+    "Professional truck and van upfitting solutions for fleet operators, contractors, municipalities, and commercial vehicle owners — from ladder racks to interior systems.",
+  eyebrow: "Truck & Van Upfitting",
+  heroTitle: "Professional Truck & Van Upfitting Solutions",
+  heroDescription:
+    "Custom commercial vehicle installations for fleets and work vehicles — engineered to improve organization, durability, safety, and day-to-day productivity.",
+  heroImage: images.truckOrangeFreightliner,
+  heroVideo: videos.truckstopAerial,
+  stats: [
+    { value: "100+", label: "Vehicle Upfits" },
+    { value: "24/7", label: "Fleet Support" },
+    { value: "12 yrs", label: "Installation Experience" },
+  ],
+  introEyebrow: "Built for Work",
+  introHeading: "Upfitting that Turns Vehicles Into Better Tools",
+  introParagraphs: [
+    "Truck and Speed delivers premium upfitting solutions for fleet vans, commercial trucks, utility vehicles, municipal fleets, contractor rigs, and personal work vehicles. Every installation is planned around how your team uses the vehicle day in and day out.",
+    "From ladder racks, shelving, and running boards to flooring, wall systems, and cargo management solutions, our work is built for productivity, durability, safety, and long-term organization that looks as good as it performs."
+  ],
+  introImage: images.portraitManTruck,
+  introHighlights: [
+    "Fleet van and truck upfitting",
+    "Ladder rack, running board, and shelving installations",
+    "Interior wall, flooring, and cargo management systems",
+    "Custom accessories and utility vehicle upgrades",
+  ],
+  features: [
+    { icon: "truck", title: "Fleet Van Upfitting", description: "Interior layouts, shelving, wall systems, and storage designed for service and delivery operations." },
+    { icon: "construction", title: "Fleet Truck Upfitting", description: "Work-ready installations for contractors, utilities, telecommunications, and municipal fleets." },
+    { icon: "store", title: "Cargo Management", description: "Smart organization systems that improve access, protect tools, and increase payload efficiency." },
+    { icon: "shield-check", title: "Protective Equipment", description: "Durable accessories and protective systems built for heavy use and rough jobsite conditions." },
+    { icon: "settings", title: "Custom Accessories", description: "Tailored components and add-ons that make your vehicle perform the way your operation demands." },
+    { icon: "check-circle", title: "Professional Installation", description: "Clean, precise work completed by experienced installers with an eye for long-term durability." },
+  ],
+  videoUrl: videos.truckstopAerial,
+  videoPoster: images.truckOrangeFreightliner,
+  videoHeading: "Installation Work That Looks as Good as It Performs",
+  videoText:
+    "Our upfitting team combines premium products and professional installation to create clean, durable vehicle systems that stand up to real-world work.",
+  gallery: [
+    { src: images.truckOrangeFreightliner, caption: "Commercial Truck Upfit" },
+    { src: images.portraitManTruck, caption: "Utility Vehicle Build" },
+    { src: images.truckMountain, caption: "Work Truck Accessories" },
+    { src: images.equipLoader, caption: "Fleet Equipment Installation" },
+    { src: images.factoryConveyorWide, caption: "Interior Organization System" },
+  ],
+  processHeading: "Installation Highlights",
+  processIntro: "A selection of upfit capabilities built for commercial fleets and work vehicles.",
+  faqs: [
+    { q: "What types of vehicles do you upfit?", a: "We install equipment and accessories for fleet vans, box trucks, service trucks, utility vehicles, contractor rigs, municipal fleets, and personal work trucks." },
+    { q: "Can you help with custom fleet configurations?", a: "Yes. We work with fleet operators and individual owners to plan layouts, select products, and install systems that match the job at hand." },
+    { q: "Do you provide installation only or full project support?", a: "We can support the full process from consultation and planning through installation and final quality inspection." },
+    { q: "What kinds of accessories do you install?", a: "We install ladder racks, running boards, shelving, tool storage, cargo management systems, bed slides, interior wall panels, flooring, lighting, and more." },
+  ],
+  relatedServices: [
+    { label: "Manufacturer Representation", to: "/manufacturer-representation" },
+    { label: "Industrial Marketing", to: "/industrial-marketing" },
+    { label: "Commercial Media Production", to: "/commercial-media-production" },
+  ],
+  ctaHeading: "Let's Build the Right Upfit for Your Vehicle",
+  ctaSubtext: "Tell us what your truck or van needs to do better — we’ll help plan a professional installation that fits your workflow.",
+  ctaImage: images.heroNightHighway,
+};
+
 export const professionalPhotography: ServicePageData = {
   slug: "professional-photography",
   metaTitle: "Professional Industrial & Equipment Photography Services",

@@ -11,6 +11,7 @@ import ProfessionalPhotography from "./pages/ProfessionalPhotography";
 import ProfessionalVideography from "./pages/ProfessionalVideography";
 import CommercialMediaProduction from "./pages/CommercialMediaProduction";
 import HeavyEquipmentCampaigns from "./pages/HeavyEquipmentCampaigns";
+import TruckAndVanUpfitting from "./pages/TruckAndVanUpfitting";
 import Portfolio from "./pages/Portfolio";
 import IndustriesServed from "./pages/IndustriesServed";
 import Process from "./pages/Process";
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/professional-videography" element={<ProfessionalVideography />} />
           <Route path="/commercial-media-production" element={<CommercialMediaProduction />} />
           <Route path="/heavy-equipment-campaigns" element={<HeavyEquipmentCampaigns />} />
+          <Route path="/truck-and-van-upfitting" element={<TruckAndVanUpfitting />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/industries-served" element={<IndustriesServed />} />
           <Route path="/process" element={<Process />} />

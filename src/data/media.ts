@@ -93,7 +93,7 @@ export const images = {
   aerialIndustrialTown: "https://images.pexels.com/photos/6060193/pexels-photo-6060193.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1200",
 
   portraitSafetyVest: "https://images.pexels.com/photos/14797987/pexels-photo-14797987.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640",
-  portraitManTruck: "https://images.pexels.com/photos/7540490/pexels-photo-7540490.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640",
+  portraitManTruck: "https://images.pexels.com/photos/7309129/pexels-photo-7309129.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640",
   portraitMechanicWoman: "https://images.pexels.com/photos/7018505/pexels-photo-7018505.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640",
   portraitMechanicGarage: "https://images.pexels.com/photos/7541351/pexels-photo-7541351.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640",
   portraitDriverWheel: "https://images.pexels.com/photos/14797991/pexels-photo-14797991.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640",

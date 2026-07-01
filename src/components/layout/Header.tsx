@@ -28,15 +28,8 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto flex max-w-[1440px] items-center justify-between px-6 lg:px-12">
-        <Link to="/" data-cursor-hover className="group flex items-center gap-2.5">
-          <span
-            className={`flex h-9 w-9 items-center justify-center rounded-xl bg-ink font-display text-sm font-bold text-volt transition-transform duration-300 group-hover:scale-105`}
-          >
-            TS
-          </span>
-          <span className={`font-display text-lg font-semibold tracking-tight ${scrolled || open ? "text-ink" : "text-white"}`}>
-            Truck<span className="text-primary">&amp;</span>Speed
-          </span>
+        <Link to="/" data-cursor-hover className="group flex items-center gap-3">
+          <img src="/images/logo.png" alt="Truck and Speed logo" className="h-14 w-auto rounded-xl object-contain" />
         </Link>
 
         <nav className="hidden items-center gap-1 rounded-full border px-2 py-1.5 lg:flex" style={{ borderColor: scrolled || open ? "rgba(10,14,26,0.08)" : "rgba(255,255,255,0.15)" }}>

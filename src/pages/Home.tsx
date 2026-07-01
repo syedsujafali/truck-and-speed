@@ -14,6 +14,7 @@ import { gsap } from "../lib/gsap";
 
 const serviceIcons: Record<string, string> = {
   "/manufacturer-representation": "handshake",
+  "/truck-and-van-upfitting": "truck",
   "/consulting-advisory": "compass",
   "/industrial-marketing": "target",
   "/professional-photography": "camera",
@@ -23,12 +24,13 @@ const serviceIcons: Record<string, string> = {
 };
 
 const serviceDescriptions: Record<string, string> = {
-  "/manufacturer-representation": "Dealer development and channel representation for equipment manufacturers.",
-  "/consulting-advisory": "Strategic advisory for growth, positioning, and go-to-market planning.",
-  "/industrial-marketing": "Demand generation campaigns built for long industrial sales cycles.",
-  "/professional-photography": "On-location and studio photography for equipment and facilities.",
-  "/professional-videography": "Cinematic video production, from product films to jobsite documentaries.",
-  "/commercial-media-production": "Full commercial and multi-platform media production management.",
+  "/truck-and-van-upfitting": "Professional truck and van upfitting for fleet vehicles, service vans, utility trucks, and work-ready personal vehicles.",
+  "/manufacturer-representation": "Supporting manufacturers with market access, fleet-facing equipment promotion, and customer connection strategies.",
+  "/consulting-advisory": "Fleet planning, product strategy, and business development guidance for commercial vehicle operators and manufacturers.",
+  "/industrial-marketing": "Demand generation campaigns built for industrial buyers, fleet operators, and equipment brands.",
+  "/professional-photography": "Product, installation, and fleet photography for upfit brands, truck equipment manufacturers, and commercial operators.",
+  "/professional-videography": "Cinematic installation videos, promotional media, and project storytelling for truck and fleet businesses.",
+  "/commercial-media-production": "Full commercial and multi-platform media production for vehicle, fleet, and industrial brands.",
 };
 
 export default function Home() {
@@ -84,8 +86,8 @@ export default function Home() {
   return (
     <Layout>
       <Seo
-        title="Industrial Marketing, Media & Manufacturer Representation"
-        description="Truck and Speed is a premium industrial partner delivering manufacturer representation, consulting, industrial marketing, photography, and cinematic media production for heavy equipment brands."
+        title="Truck & Van Upfitting Center for Commercial Fleets and Work Vehicles"
+        description="Truck and Speed is a professional truck and van upfitting center delivering premium fleet upfitting, commercial vehicle customization, accessory installation, and complementary consulting and media services."
         path="/"
         image={images.heroNightHighway}
         schema={{
@@ -116,7 +118,7 @@ export default function Home() {
           loop
           playsInline
         >
-          <source src={videos.mountainClimb} type="video/mp4" />
+          <source src={videos.truckstopAerial} type="video/mp4" />
         </video>
         <img
           src={images.heroNightHighway}
@@ -132,41 +134,39 @@ export default function Home() {
           <div>
             <p data-hero-sub className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.25em] text-volt">
               <span className="h-1.5 w-1.5 animate-pulse-dot rounded-full bg-volt" />
-              Industrial Representation &amp; Media
+              Truck &amp; Van Upfitting Center
             </p>
-            <h1 className="max-w-2xl overflow-hidden text-5xl font-semibold leading-[1.02] text-white sm:text-6xl lg:text-7xl">
+            <h1 className="max-w-3xl overflow-hidden text-5xl font-semibold leading-[1.02] text-white sm:text-6xl lg:text-7xl">
               <span className="mask-reveal">
                 <span data-hero-word className="inline-block">
-                  Momentum for
+                  Professional
                 </span>
               </span>
               <span className="mask-reveal">
                 <span data-hero-word className="inline-block text-gradient">
-                  Industrial
+                  Truck &amp; Van
                 </span>
               </span>
               <span className="mask-reveal">
                 <span data-hero-word className="inline-block">
-                  Brands That{" "}
-                  <span className="relative inline-block text-volt">
-                    Move.
-                    <svg className="absolute -bottom-2 left-0 w-full" height="10" viewBox="0 0 200 10" fill="none">
-                      <path d="M2 8C40 2 160 2 198 8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-                    </svg>
-                  </span>
+                  Upfitting
+                </span>
+              </span>
+              <span className="mask-reveal">
+                <span data-hero-word className="inline-block">
+                  Solutions Built for Work.
                 </span>
               </span>
             </h1>
-            <p data-hero-sub className="mt-8 max-w-lg text-base leading-relaxed text-slate-light sm:text-lg">
-              Truck and Speed represents, markets, and produces media for heavy equipment and industrial brands —
-              from dealer floor to broadcast screen.
+            <p data-hero-sub className="mt-8 max-w-2xl text-base leading-relaxed text-slate-light sm:text-lg">
+              From fleet vans and service trucks to utility vehicles and personal work rigs, we deliver premium vehicle upfitting, accessory installation, and commercial fleet customization designed for performance.
             </p>
             <div data-hero-cta className="mt-10 flex flex-wrap items-center gap-4">
               <MagneticButton to="/contact" variant="volt">
-                Start a Project
+                Request a Quote
               </MagneticButton>
-              <MagneticButton to="/portfolio" variant="outline">
-                View Our Work
+              <MagneticButton to="/truck-and-van-upfitting" variant="outline">
+                View Our Projects
               </MagneticButton>
             </div>
           </div>
@@ -191,13 +191,14 @@ export default function Home() {
           {[...Array(2)].map((_, dup) => (
             <div key={dup} className="flex gap-12">
               {[
+                "Truck & Van Upfitting",
+                "Fleet Vehicle Customization",
+                "Commercial Vehicle Accessories",
                 "Manufacturer Representation",
-                "Industrial Marketing",
-                "Professional Photography",
-                "Professional Videography",
-                "Commercial Media Production",
-                "Heavy Equipment Campaigns",
                 "Consulting & Advisory",
+                "Industrial Photography",
+                "Commercial Videography",
+                "Industrial Marketing",
               ].map((t) => (
                 <span key={t} className="flex items-center gap-4 text-sm font-semibold uppercase tracking-widest text-slate">
                   {t} <span className="h-1.5 w-1.5 rounded-full bg-primary" />
@@ -216,29 +217,24 @@ export default function Home() {
               Who We Are
             </p>
             <h2 className="text-3xl font-semibold leading-tight text-ink sm:text-4xl lg:text-5xl">
-              A Full-Service Partner for the Industrial Buyer's Journey
+              A Professional Upfitting Center for Fleet Vehicles, Work Trucks, and Service Vans
             </h2>
             <p className="mt-6 text-base leading-relaxed text-slate">
-              Truck and Speed was built by people who understand heavy equipment — not by a generic ad agency
-              guessing at your market. We combine manufacturer representation, strategic consulting, and
-              cinematic production under one roof, so every dealer relationship, campaign, and film reinforces
-              the same growth strategy.
+              Truck and Speed is the destination for premium commercial vehicle customization, fleet upfitting, and professional accessory installation. We build organized, durable, work-ready vehicles for contractors, municipalities, utility teams, delivery operations, and commercial fleets.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate">
-              From St. George, Utah, we work with manufacturers, dealers, and fleets across the country —
-              embedding in facilities, jobsites, and boardrooms to build media and momentum that actually
-              closes deals.
+              Our team combines installation expertise with manufacturer representation, consulting, and media production so every build is supported by product knowledge, real-world planning, and professional execution.
             </p>
             <div className="mt-10">
-              <MagneticButton to="/about" variant="outline-dark">
-                More About Us
+              <MagneticButton to="/truck-and-van-upfitting" variant="outline-dark">
+                Explore Upfitting Services
               </MagneticButton>
             </div>
           </Reveal>
           <Reveal className="grid grid-cols-2 gap-4">
-            <img src={images.utahZionRoad2} alt="Winding desert highway through southern Utah red rock canyon" className="col-span-2 h-64 w-full rounded-3xl object-cover sm:h-80" loading="lazy" />
-            <img src={images.factoryHighTech} alt="Industrial manufacturing facility" className="h-40 w-full rounded-3xl object-cover sm:h-52" loading="lazy" />
-            <img src={images.crewCamera} alt="Video production crew filming" className="h-40 w-full rounded-3xl object-cover sm:h-52" loading="lazy" />
+            <img src={images.truckOrangeFreightliner} alt="Commercial truck with premium work-ready upfitting" className="col-span-2 h-64 w-full rounded-3xl object-cover sm:h-80" loading="lazy" />
+            <img src={images.portraitManTruck} alt="Professional installation work on a utility truck" className="h-40 w-full rounded-3xl object-cover sm:h-52" loading="lazy" />
+            <img src={images.equipLoader} alt="Heavy-duty work vehicle setup for industrial use" className="h-40 w-full rounded-3xl object-cover sm:h-52" loading="lazy" />
           </Reveal>
         </div>
       </section>
@@ -265,7 +261,7 @@ export default function Home() {
             What We Do
           </p>
           <h2 className="text-3xl font-semibold text-ink sm:text-4xl lg:text-5xl">
-            Services Built Around Industrial Growth
+            Premium Truck &amp; Van Upfitting, Backed by Industry Expertise
           </h2>
         </Reveal>
 
@@ -290,6 +286,10 @@ export default function Home() {
               <div>
                 <h3 className="text-lg font-semibold text-ink">{s.label}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-slate">{serviceDescriptions[s.to]}</p>
+                <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+                  Learn More
+                  <Icon name="arrow-right" size={16} strokeWidth={2} />
+                </span>
               </div>
             </Link>
           ))}

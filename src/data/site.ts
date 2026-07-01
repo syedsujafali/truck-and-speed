@@ -1,6 +1,6 @@
 export const company = {
   name: "Truck and Speed",
-  tagline: "Industrial Momentum, Engineered.",
+  tagline: "Professional Truck & Van Upfitting Center",
   phone: "435-414-1778",
   phoneHref: "tel:14354141778",
   email: "info@truckandspeed.com",
@@ -19,11 +19,12 @@ export const company = {
 export type NavItem = { label: string; to: string };
 
 export const services: NavItem[] = [
+  { label: "Truck & Van Upfitting", to: "/truck-and-van-upfitting" },
   { label: "Manufacturer Representation", to: "/manufacturer-representation" },
   { label: "Consulting & Advisory", to: "/consulting-advisory" },
+  { label: "Industrial Photography", to: "/professional-photography" },
+  { label: "Commercial Videography", to: "/professional-videography" },
   { label: "Industrial Marketing", to: "/industrial-marketing" },
-  { label: "Professional Photography", to: "/professional-photography" },
-  { label: "Professional Videography", to: "/professional-videography" },
   { label: "Commercial Media Production", to: "/commercial-media-production" },
   { label: "Heavy Equipment Campaigns", to: "/heavy-equipment-campaigns" },
 ];
@@ -31,7 +32,7 @@ export const services: NavItem[] = [
 export const mainNav: NavItem[] = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
-  { label: "Services", to: "/manufacturer-representation" },
+  { label: "Services", to: "/truck-and-van-upfitting" },
   { label: "Portfolio", to: "/portfolio" },
   { label: "Industries", to: "/industries-served" },
   { label: "Process", to: "/process" },
@@ -120,8 +121,8 @@ export const processSteps = [
 ];
 
 export const stats = [
-  { value: 180, suffix: "+", label: "Manufacturer Partnerships" },
-  { value: 12, suffix: " yrs", label: "Industrial Market Experience" },
-  { value: 640, suffix: "+", label: "Productions Delivered" },
-  { value: 38, suffix: "M+", label: "Media Impressions Generated" },
+  { value: 250, suffix: "+", label: "Vehicle Upfits Completed" },
+  { value: 12, suffix: " yrs", label: "Installation Experience" },
+  { value: 24, suffix: "/7", label: "Fleet Support" },
+  { value: 100, suffix: "%", label: "Custom Installations" },
 ];

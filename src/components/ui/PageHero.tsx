@@ -7,6 +7,7 @@ export default function PageHero({
   title,
   description,
   image,
+  video,
   breadcrumb,
   children,
 }: {
@@ -14,6 +15,7 @@ export default function PageHero({
   title: string;
   description: string;
   image: string;
+  video?: string;
   breadcrumb: string;
   children?: ReactNode;
 }) {
@@ -57,7 +59,11 @@ export default function PageHero({
         </div>
 
         <div ref={imgRef} className="relative aspect-[4/3] overflow-hidden rounded-3xl will-change-transform lg:aspect-auto">
-          <img src={image} alt="" className="h-full w-full object-cover" loading="eager" />
+          {video ? (
+            <video src={video} poster={image} autoPlay muted loop playsInline className="h-full w-full object-cover" />
+          ) : (
+            <img src={image} alt="" className="h-full w-full object-cover" loading="eager" />
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
           <div className="absolute inset-0 ring-1 ring-inset ring-white/10" />
           <div className="absolute bottom-5 left-5 flex items-center gap-2 rounded-full bg-ink/70 px-4 py-2 backdrop-blur-sm">

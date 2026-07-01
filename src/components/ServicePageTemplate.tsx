@@ -17,6 +17,7 @@ export type ServicePageData = {
   heroTitle: string;
   heroDescription: string;
   heroImage: string;
+  heroVideo?: string;
   stats: { value: string; label: string }[];
   introEyebrow: string;
   introHeading: string;
@@ -71,6 +72,7 @@ export default function ServicePageTemplate({ data }: { data: ServicePageData })
         title={data.heroTitle}
         description={data.heroDescription}
         image={data.heroImage}
+        video={data.heroVideo}
         breadcrumb={data.eyebrow}
       >
         <div className="mt-10 flex flex-wrap gap-8 border-t border-white/10 pt-6">
